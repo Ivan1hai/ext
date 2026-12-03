@@ -349,7 +349,7 @@
             "name": "Việt Nam Thư Quán",
             "author": "ivanzzz",
             "path": "https://raw.githubusercontent.com/Ivan1hai/ext/main/novel/vnthuquan.org_ok/plugin.zip",
-            "version": 12,
+            "version": 15,
             "source": "https://vnthuquan.org/",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/novel/vnthuquan.org_ok/icon.png",
             "description": "Đọc truyện từ Việt Nam Thư Quán",
@@ -883,6 +883,17 @@
             "description": "台灣小說網 - Đọc truyện online",
             "type": "chinese_novel",
             "locale": "zh_CN"
+        },
+        {
+            "name": "PhimFlex",
+            "author": "ivanzzz",
+            "path": "https://raw.githubusercontent.com/Ivan1hai/ext/main/video/phimflex.com_ok/plugin.zip",
+            "version": 1,
+            "source": "https://phimflex.com",
+            "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/video/phimflex.com_ok/icon.png",
+            "description": "Plugin xem phim PhimFlex (phimflex.com) - phim bộ/lẻ/hoạt hình Vietsub, đa nguồn phát (PA m3u8 HD, OP, VD, NC)",
+            "type": "video",
+            "locale": "vi_VN"
         }
     ]
 }
