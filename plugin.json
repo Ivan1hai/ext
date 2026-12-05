@@ -905,6 +905,17 @@
             "description": "Doc truyen tren WebNovel (tieng Viet + English) qua API cong cong",
             "type": "novel",
             "locale": "en_US"
+        },
+        {
+            "name": "fanqienovel - 番茄小说网",
+            "author": "ivanzzz",
+            "path": "https://raw.githubusercontent.com/Ivan1hai/ext/main/chinese_novel/fanqienovel_ok/plugin.zip",
+            "version": 1,
+            "source": "https://fanqienovel.com/",
+            "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/chinese_novel/fanqienovel_ok/icon.png",
+            "description": "番茄小说网 - Truyện tiếng Trung (ByteDance). Giai ma PUA va doc offline.",
+            "type": "novel",
+            "locale": "zh_CN"
         }
     ]
 }
