@@ -916,6 +916,17 @@
             "description": "番茄小说网 - Truyện tiếng Trung (ByteDance). Giai ma PUA va doc offline.",
             "type": "novel",
             "locale": "zh_CN"
+        },
+        {
+            "name": "LunarX",
+            "author": "ivanzzz",
+            "path": "https://raw.githubusercontent.com/Ivan1hai/ext/main/video/lunarx.cz_ok/plugin.zip",
+            "version": 1,
+            "source": "https://lunarx.cz",
+            "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/video/lunarx.cz_ok/icon.png",
+            "description": "Xem anime tren LunarX (Vietsub / Loeng tiep, HLS)",
+            "type": "video",
+            "locale": "vi"
         }
     ]
 }
