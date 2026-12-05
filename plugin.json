@@ -866,12 +866,12 @@
             "name": "LunarX",
             "author": "ivanzzz",
             "path": "https://raw.githubusercontent.com/Ivan1hai/ext/main/eng_novel/lunarx.to_ok/plugin.zip",
-            "version": 1,
+            "version": 2,
             "source": "https://lunarx.to/novel",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/eng_novel/lunarx.to_ok/icon.png",
             "description": "LunarX - đọc truyện novel online (NovelFire + LunarX)",
-            "type": "novel",
-            "locale": "vi_VN"
+            "type": "eng_novel",
+            "locale": "en_US"
         },
         {
             "name": "xsw - 台灣小說網",
