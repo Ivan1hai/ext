@@ -927,6 +927,17 @@
             "description": "Xem anime tren LunarX (Vietsub / Loeng tiep, HLS)",
             "type": "video",
             "locale": "vi"
+        },
+        {
+            "name": "TruyenTV",
+            "author": "ivanzzz",
+            "path": "https://raw.githubusercontent.com/Ivan1hai/ext/main/novel/tvtruyen1_ok/plugin.zip",
+            "version": 1,
+            "source": "[https://www.tvtruyen1.com](https://www.tvtruyen1.com)",
+            "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/novel/tvtruyen1_ok/icon.png",
+            "description": "Doc truyen chu tren TruyenTV (tvtruyen1.com)",
+            "type": "novel",
+            "locale": "vi_VN"
         }
     ]
 }
