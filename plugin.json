@@ -971,6 +971,17 @@
             "description": "第一版主网 - m.111bz.cc (truyen tien Trung, GBK)",
             "type": "novel",
             "locale": "zh-CN"
+        },
+        {
+            "name": "banshanren - 搬山人小说网",
+            "author": "ivanzzz",
+            "path": "https://raw.githubusercontent.com/Ivan1hai/ext/main/chinese_novel/banshanren.com_ok/plugin.zip",
+            "version": 1,
+            "source": "https://www.banshanren.com/",
+            "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/chinese_novel/banshanren.com_ok/icon.png",
+            "description": "搬山人小说网 - Truyen tien Trung. Doc offline, muc luc day du.",
+            "type": "novel",
+            "locale": "zh-CN"
         }
     ]
 }
