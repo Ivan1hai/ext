@@ -960,6 +960,17 @@
             "description": "筆下中文網 - Truyện tiếng Trung (PHP SSR, mục lục đầy đủ trong 1 trang).",
             "type": "novel",
             "locale": "zh-CN"
+        },
+        {
+            "name": "第一版主网 (111bz)",
+            "author": "ivanzzz",
+            "path": "https://raw.githubusercontent.com/Ivan1hai/ext/main/chinese_novel/m.111bz.cc_ok/plugin.zip",
+            "version": 1,
+            "source": "http://m.111bz.cc",
+            "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/chinese_novel/m.111bz.cc_ok/icon.png",
+            "description": "第一版主网 - m.111bz.cc (truyen tien Trung, GBK)",
+            "type": "novel",
+            "locale": "zh-CN"
         }
     ]
 }
