@@ -943,11 +943,11 @@
             "name": "新暖才文学网 (翠微居)",
             "author": "ivanzzz",
             "path": "https://raw.githubusercontent.com/Ivan1hai/ext/main/chinese_novel/xncwxw_ok/plugin.zip",
-            "version": 1,
+            "version": 2,
             "source": "https://m.xncwxw.net",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/chinese_novel/xncwxw_ok/icon.png",
             "description": "新暖才文学网 / 翠微居 - m.xncwxw.net (truyen tien Trung, GBK)",
-            "type": "novel",
+            "type": "chinese_novel",
             "locale": "zh-CN"
         },
         {
