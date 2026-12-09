@@ -360,10 +360,10 @@
             "name": "Wiki Dịch",
             "author": "ivanzzz",
             "path": "https://raw.githubusercontent.com/Ivan1hai/ext/main/novel/wikicv.net_ok/plugin.zip",
-            "version": 5,
-            "source": "https://wikicv.net",
+            "version": 6,
+            "source": "https://wikicv.org",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/novel/wikicv.net_ok/icon.png",
-            "description": "Đọc truyện trên trang Wiki Dịch",
+            "description": "Đọc truyện trên trang Wiki Dịch, review ở thông tin truyện",
             "type": "novel",
             "locale": "vi_VN"
         },
