@@ -23,7 +23,7 @@
             "source": "https://b.faloo.com",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/chinese_novel/bfaloo_ok/icon.png",
             "description": "BFaloo (飞卢小说)",
-            "type": "chinese_novel",
+            "type": "novel",
             "locale": "zh-CN"
         },
         {
@@ -67,7 +67,7 @@
             "source": "https://mattreadingtranslations.com/",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/eng_novel/mattreadingtranslations.com_ok/icon.png",
             "description": "Doc truyen tu MattReadingTranslations",
-            "type": "eng_novel",
+            "type": "novel",
             "locale": "en_US"
         },
         {
@@ -89,7 +89,7 @@
             "source": "https://novelnext.me",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/eng_novel/novelnext.me_ok/icon.png",
             "description": "Read novels on NovelNext",
-            "type": "eng_novel",
+            "type": "novel",
             "locale": "en_US"
         },
         {
@@ -97,7 +97,7 @@
             "author": "ivanzzz",
             "path": "https://raw.githubusercontent.com/Ivan1hai/ext/main/video/motchillzc.cc_ok/plugin.zip",
             "version": 6,
-            "source": "https://motchille.cx/",
+            "source": "https://motchillu.mx//",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/video/motchillzc.cc_ok/icon.png",
             "description": "Xem phim online Vietsub, Thuyết minh trên MotChill",
             "type": "video",
@@ -143,7 +143,7 @@
             "version": 1,
             "source": "https://khotruyenchu.me/",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/novel/khotruyenchu.me_ok/icon.png",
-            "description": "Đọc truyện trên Kho Truyện Chữ",
+            "description": "Đọc truyện trên Kho Truyện Chữ (khotruyenchu.me)",
             "type": "novel",
             "locale": "vi_VN"
         },
@@ -240,9 +240,9 @@
             "author": "ivanzzz",
             "path": "https://raw.githubusercontent.com/Ivan1hai/ext/main/novel/truyen.tangthuvien.vn_ok/plugin.zip",
             "version": 2,
-            "source": "https://truyen.tangthuvien.vn",
+            "source": "https://tangthuvien.org",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/novel/truyen.tangthuvien.vn_ok/icon.png",
-            "description": "Đọc truyện tại Tàng Thư Viện",
+            "description": "Đọc truyện tại Tàng Thư Viện (Next.js)",
             "type": "novel",
             "locale": "vi_VN"
         },
@@ -394,7 +394,7 @@
             "author": "ivanzzz",
             "path": "https://raw.githubusercontent.com/Ivan1hai/ext/main/video/phimmoir.app_ok/plugin.zip",
             "version": 5,
-            "source": "https://phimmoic.ws",
+            "source": "https://phimmoic.id",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/video/phimmoir.app_ok/icon.png",
             "description": "Xem phim online Vietsub, Thuyet minh tren Phimmoir",
             "type": "video",
@@ -408,7 +408,7 @@
             "source": "https://www.69shuba.com",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/chinese_novel/69shuba_ok/icon.png",
             "description": "69书吧 - 69shuba.com",
-            "type": "chinese_novel",
+            "type": "novel",
             "locale": "zh_CN"
         },
         {
@@ -503,7 +503,7 @@
             "name": "allin1",
             "author": "ivanzzz",
             "path": "https://raw.githubusercontent.com/Ivan1hai/ext/main/novel/allin1_ok/plugin.zip",
-            "version": 4,
+            "version": 5,
             "source": "http://14.225.254.182/",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/novel/allin1_ok/icon.png",
             "description": "Đọc truyện trên Sáng Tác Việt - nền tảng văn học mạng mở",
@@ -584,7 +584,7 @@
             "source": "https://novelfull.net",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/eng_novel/novelfull.net_ok/icon.png",
             "description": "Read novels on NovelFull.Net (uses Browser engine to bypass Cloudflare)",
-            "type": "eng_novel",
+            "type": "novel",
             "locale": "en_US"
         },
         {
@@ -672,7 +672,7 @@
             "source": "https://uukanshu.cc",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/chinese_novel/uukanshu_ok/icon.png",
             "description": "UU看書 - 繁體免費小說網",
-            "type": "chinese_novel",
+            "type": "novel",
             "locale": "zh_CN"
         },
         {
@@ -727,7 +727,7 @@
             "source": "https://syosetu.org",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/jp_novel/syosetu.org_ok/icon.png",
             "description": "ハーメルン - SS・小説投稿サイト (syosetu.org). Cần CONFIG_COOKIE cf_clearance + CONFIG_UA do Cloudflare.",
-            "type": "chinese_novel",
+            "type": "novel",
             "locale": "ja_JP"
         },
         {
@@ -848,7 +848,7 @@
             "source": "https://lunarx.to/novel",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/eng_novel/lunarx.to_ok/icon.png",
             "description": "LunarX - đọc truyện novel online (NovelFire + LunarX)",
-            "type": "eng_novel",
+            "type": "novel",
             "locale": "en_US"
         },
         {
@@ -859,7 +859,7 @@
             "source": "https://m.xsw.tw/",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/chinese_novel/xsw.tw_ok/icon.png",
             "description": "台灣小說網 - Đọc truyện online",
-            "type": "chinese_novel",
+            "type": "novel",
             "locale": "zh_CN"
         },
         {
