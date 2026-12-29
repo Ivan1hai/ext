@@ -228,10 +228,10 @@
             "name": "Tiệm Truyện Chữ",
             "author": "ivanzzz",
             "path": "https://raw.githubusercontent.com/Ivan1hai/ext/main/novel/tiemtruyenchu_ok/plugin.zip",
-            "version": 10,
+            "version": 11,
             "source": "https://www.tiemtruyenchu.com/",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/novel/tiemtruyenchu_ok/icon.png",
-            "description": "Doc truyen chu tren Tiem Truyen Chu (api 1.1.1). Cau hinh tai khoan trong Cai dat extension de doc noi dung chuong.",
+            "description": "Doc truyen chu tren Tiem Truyen Chu lien he @ivan1haiz.",
             "type": "novel",
             "locale": "vi_VN"
         },
@@ -265,17 +265,6 @@
             "source": "https://truyendich.me",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/novel/truyendich.ai_ok/icon.png",
             "description": "Doc truyen tai TruyenDich.AI",
-            "type": "novel",
-            "locale": "vi_VN"
-        },
-        {
-            "name": "Cơm Nguội Novel",
-            "author": "ivanzzz",
-            "path": "https://raw.githubusercontent.com/Ivan1hai/ext/main/novel/truyendichmienphi_ok/plugin.zip",
-            "version": 8,
-            "source": "https://comnguoinovel.com",
-            "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/novel/truyendichmienphi_ok/icon.png",
-            "description": "Cơm Nguội Novel (Truyện Dịch Miễn Phí)",
             "type": "novel",
             "locale": "vi_VN"
         },
@@ -885,17 +874,6 @@
             "locale": "en_US"
         },
         {
-            "name": "fanqienovel - 番茄小说网",
-            "author": "ivanzzz",
-            "path": "https://raw.githubusercontent.com/Ivan1hai/ext/main/chinese_novel/fanqienovel_ok/plugin.zip",
-            "version": 1,
-            "source": "https://fanqienovel.com/",
-            "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/chinese_novel/fanqienovel_ok/icon.png",
-            "description": "番茄小说网 - Truyện tiếng Trung (ByteDance). Giai ma PUA va doc offline.",
-            "type": "novel",
-            "locale": "zh_CN"
-        },
-        {
             "name": "LunarX",
             "author": "ivanzzz",
             "path": "https://raw.githubusercontent.com/Ivan1hai/ext/main/video/lunarx.cz_ok/plugin.zip",
@@ -914,6 +892,17 @@
             "source": "[https://www.tvtruyen1.com](https://www.tvtruyen1.com)",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/novel/tvtruyen1_ok/icon.png",
             "description": "Doc truyen chu tren TruyenTV (tvtruyen1.com)",
+            "type": "novel",
+            "locale": "vi_VN"
+        },
+        {
+            "name": "Cơm Nguội Novel",
+            "author": "ivanzzz",
+            "path": "https://raw.githubusercontent.com/Ivan1hai/ext/main/novel/cnnovel.site_ok/plugin.zip",
+            "version": 1,
+            "source": "https://comnguoinovel.com",
+            "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/novel/cnnovel.site_ok/icon.png",
+            "description": "Doc cơm Nguội Novel lien he @ivan1haiz",
             "type": "novel",
             "locale": "vi_VN"
         }
