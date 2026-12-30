@@ -905,6 +905,17 @@
             "description": "Doc cơm Nguội Novel lien he @ivan1haiz",
             "type": "novel",
             "locale": "vi_VN"
+        },
+        {
+            "name": "Bilibili.tv",
+            "author": "ivanzzz",
+            "path": "https://raw.githubusercontent.com/Ivan1hai/ext/main/video/bilibili.tv_ok/plugin.zip",
+            "version": 1,
+            "source": "https://www.bilibili.tv",
+            "icon": "https://raw.githubusercontent.com/Ivan1hai/ext/main/video/bilibili.tv_ok/icon.png",
+            "description": "Anime và video trên Bilibili.tv (Bstation)",
+            "type": "video",
+            "locale": "vi"
         }
     ]
 }
